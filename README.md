@@ -133,6 +133,7 @@ This is a curated list of awesome resources for MIDI. Each category contains a l
 - [Synthtopia](https://www.synthtopia.com/) 💿 - A blog on electronic music technology, featuring articles, news, and reviews on MIDI instruments and software.
 - [Sweetwater Sound](https://www.sweetwater.com/insync/?s=midi) 🎤 - A blog on pro audio and music technology, featuring articles, reviews, and tutorials on MIDI equipment and software.
 - [MIDI 2.0 Developer Information](https://midi.org/developer-white-papers) 📝 - Articles to help developers take advantage of MIDI.
+- [Inspect a multitrack MIDI export](https://github.com/hannes-wan/jamloom-official/blob/main/docs/inspect-midi-export.md) 🎼 - A hands-on example for checking a Type 1 file’s tempo, bar boundaries, and General MIDI drum channel before importing it into a DAW.
 
 ## Podcasts
 
