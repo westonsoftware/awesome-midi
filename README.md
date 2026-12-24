@@ -94,6 +94,8 @@ This is a curated list of awesome resources for MIDI. Each category contains a l
 
 ### Audio-to-MIDI Conversion
 
+- [AudioToMIDI](https://audiotomidionline.com/) 🎼 - Browser-based polyphonic audio-to-MIDI converter with local processing (no upload), full-song free preview up to 10 minutes and a free 15s .MID sample; full export uses non-expiring credits.
+
 - [FIELDNOTE](https://midifromsound.com/) 🎼 - Browser-based MP3/WAV-to-MIDI conversion with local audio processing.
 - [MP3 to MIDI Tool](https://mp3tomiditool.com/) 🎼 - A free browser-based tool that converts clear monophonic MP3 and WAV melodies into downloadable MIDI files without uploading audio.
 - [Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/) 🎹 - A free browser-based audio-to-MIDI converter using Spotify's open-source Basic Pitch model, with a piano-roll preview; the audio is not uploaded.
