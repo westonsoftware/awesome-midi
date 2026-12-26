@@ -100,6 +100,7 @@ This is a curated list of awesome resources for MIDI. Each category contains a l
 - [MP3 to MIDI Tool](https://mp3tomiditool.com/) 🎼 - A free browser-based tool that converts clear monophonic MP3 and WAV melodies into downloadable MIDI files without uploading audio.
 - [Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/) 🎹 - A free browser-based audio-to-MIDI converter using Spotify's open-source Basic Pitch model, with a piano-roll preview; the audio is not uploaded.
 - [Plastic Voice to MIDI](https://plastic.audio/voice-to-midi/) 🎤 - Hum or sing a melody into the browser and download it as a MIDI file, one voice at a time.
+- [VinylMIDI](https://vinylmidi.com/audio-to-midi) 🎼 - Browser-based audio-to-MIDI converter that separates MP3, WAV, FLAC, and M4A files into multi-track MIDI and 192kbps MP3 stems, with a free 30-second preview (Google sign-in).
 
 ---
 
